@@ -1,0 +1,581 @@
+@charset "UTF-8";
+/* ==========================================================
+Name:
+    base.css
+
+Description:
+    サイト全体に共通する設定を記述する
+
+Contents:
+    base settings
+    javascript style hooks
+    base blocks
+========================================================== */
+/* ==========================================================
+*
+*   base settings
+*
+========================================================== */
+/* ---------------------------------------------
+*   html, body
+--------------------------------------------- */
+html,
+body {
+    color: #555555;
+    font-size: 14px;
+    font-family: "ヒラギノ明朝 Pro W6", "HiraMinPro-W6", "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "游明朝", "Yu Mincho", "meiryo", sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+}
+
+@media screen and (max-width: 750px) {
+    html,
+    body {
+        font-size: 4.375vw;
+    }
+}
+
+html {
+    overflow: auto;
+}
+
+body {
+    overflow-x: hidden;
+    min-width: 1025px;
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 750px) {
+    body {
+        min-width: 320px;
+        line-height: 1.5;
+    }
+}
+
+/* ---------------------------------------------
+*   <a> tag
+--------------------------------------------- */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ---------------------------------------------
+*   <img> tag
+--------------------------------------------- */
+img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    vertical-align: bottom;
+}
+
+/* ==========================================================
+*
+*   javascript style hooks
+*
+========================================================== */
+/* ==========================================================
+*
+*   base blocks
+*
+========================================================== */
+/* ---------------------------------------------
+*   header
+--------------------------------------------- */
+.header {
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+    background-color: #F7F8F8;
+}
+
+.header:before {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    z-index: -1;
+    display: block;
+    width: 105%;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #F7F8F8;
+    content: "";
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+}
+
+@media screen and (max-width: 750px) {
+    .header:before {
+        bottom: -4.6875vw;
+        height: 9.375vw;
+    }
+}
+
+@media screen and (orientation: landscape) and (max-width: 750px) {
+    .header:before {
+        bottom: -18px;
+        height: 40px;
+    }
+}
+
+/*  header-container
+--------------------------------------------- */
+.header-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: justify;
+    -ms-flex-align: center;
+    overflow: hidden;
+    margin-right: auto;
+    margin-left: auto;
+    padding-top: 20px;
+    max-width: 836px;
+    height: 100px;
+
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 750px) {
+    .header-container {
+        padding-top: 5px;
+        height: 80px;
+    }
+}
+
+@media screen and (orientation: landscape) and (max-width: 750px) {
+    .header-container {
+        padding-top: 5px;
+        height: 55px;
+    }
+}
+
+/*  header-logo
+--------------------------------------------- */
+.header-logo {
+    z-index: 1;
+    display: block;
+    overflow: hidden;
+    padding-top: 59px;
+    width: 126px;
+    height: 0;
+    background-image: url();
+    background-position: center center;
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+}
+
+@media screen and (max-width: 750px) {
+    .header-logo {
+        margin-right: auto;
+        margin-left: auto;
+        padding-top: 69px;
+        width: 147px;
+    }
+}
+
+@media screen and (orientation: landscape) and (max-width: 750px) {
+    .header-logo {
+        padding-top: 49px;
+        width: 127px;
+    }
+}
+
+.header-logo__link {
+    display: block;
+}
+
+/*  header-menu
+--------------------------------------------- */
+.header-menu {
+    width: 463px;
+}
+
+@media screen and (min-width: 751px) {
+    .header-menu {
+        display: block !important;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .header-menu {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 9;
+        display: none;
+        overflow-y: scroll;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+        padding-top: 18.75vw;
+        padding-right: 22.65625vw;
+        padding-bottom: 4.6875vw;
+        padding-left: 22.65625vw;
+        width: 100%;
+        height: 100vh;
+        background-color: #fff;
+    }
+}
+
+/*  header-address
+--------------------------------------------- */
+.header-address {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: justify;
+    -ms-flex-align: center;
+    margin-bottom: 12px;
+    margin-left: auto;
+    width: 293px;
+
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 750px) {
+    .header-address {
+        display: block;
+        margin-bottom: 15.625vw;
+        width: auto;
+    }
+}
+
+/* -- header-address-list -- */
+.header-address-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-align: center;
+
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 750px) {
+    .header-address-list {
+        -ms-flex-pack: justify;
+
+        -webkit-box-pack: justify;
+        justify-content: space-between;
+    }
+}
+
+.header-address-list__tel {
+    display: block;
+}
+
+.header-address-list__tel img {
+    display: block;
+    width: 179px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-address-list__tel img {
+        margin-bottom: 3.90625vw;
+        width: 100%;
+    }
+}
+
+.header-address-list__mail {
+    display: block;
+    margin-right: 10px;
+}
+
+.header-address-list__mail img {
+    display: block;
+    width: 25px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-address-list__mail img {
+        width: 14.0625vw;
+    }
+}
+
+.header-address-list__chat {
+    display: block;
+}
+
+.header-address-list__chat img {
+    display: block;
+    width: 60px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-address-list__chat img {
+        width: 34.0625vw;
+    }
+}
+
+/*  header-nav
+--------------------------------------------- */
+.header-nav__list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: justify;
+
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list-item {
+        margin-bottom: 10.9375vw;
+    }
+}
+
+.header-nav__list-item:last-child {
+    margin-right: 0;
+}
+
+.header-nav__list-item--1 {
+    width: 39px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list-item--1 {
+        width: 14.375vw;
+    }
+}
+
+.header-nav__list-item--2 {
+    width: 36px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list-item--2 {
+        width: 12.96875vw;
+    }
+}
+
+.header-nav__list-item--3 {
+    width: 43px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list-item--3 {
+        width: 15.625vw;
+    }
+}
+
+.header-nav__list-item--4 {
+    width: 59px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list-item--4 {
+        width: 21.25vw;
+    }
+}
+
+.header-nav__list-item--5 {
+    width: 106px;
+}
+
+@media screen and (max-width: 750px) {
+    .header-nav__list-item--5 {
+        width: 40.9375vw;
+    }
+}
+
+.header-nav__link {
+    display: block;
+}
+
+.header-nav__link img {
+    display: block;
+}
+
+/*  header-sp-trigger
+--------------------------------------------- */
+.header-sp-trigger,
+.header-sp-trigger span {
+    display: inline-block;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    -webkit-transition: all .4s;
+    transition: all .4s;
+}
+
+.header-sp-trigger {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    z-index: 99;
+    display: block;
+    width: 31px;
+    height: 12px;
+}
+
+@media screen and (min-width: 751px) {
+    .header-sp-trigger {
+        display: none;
+    }
+}
+
+.header-sp-trigger span {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    border-radius: 4px;
+    background-color: #5D5D5D;
+}
+
+.header-sp-trigger span:nth-of-type(1) {
+    top: 0;
+}
+
+.header-sp-trigger span:nth-of-type(2) {
+    top: 5px;
+}
+
+.header-sp-trigger span:nth-of-type(3) {
+    bottom: 0;
+}
+
+.header-sp-trigger.active span:nth-of-type(1) {
+    top: -15px;
+    -webkit-transform: translateY(20px) rotate(-45deg);
+    transform: translateY(20px) rotate(-45deg);
+}
+
+.header-sp-trigger.active span:nth-of-type(2) {
+    left: 50%;
+    opacity: 0;
+    -webkit-animation: active-menu-bar02 .8s forwards;
+    animation: active-menu-bar02 .8s forwards;
+}
+
+@-webkit-keyframes active-menu-bar02 {
+    100% {
+        height: 0;
+    }
+}
+
+@keyframes active-menu-bar02 {
+    100% {
+        height: 0;
+    }
+}
+
+.header-sp-trigger.active span:nth-of-type(3) {
+    bottom: -15px;
+    -webkit-transform: translateY(-20px) rotate(45deg);
+    transform: translateY(-20px) rotate(45deg);
+}
+
+/* ---------------------------------------------
+*   wrapper
+--------------------------------------------- */
+.wrapper {
+    padding-top: 100px;
+}
+
+@media screen and (max-width: 750px) {
+    .wrapper {
+        padding-top: 80px;
+    }
+}
+
+@media screen and (orientation: landscape) and (max-width: 750px) {
+    .wrapper {
+        padding-top: 40px;
+    }
+}
+
+/* ---------------------------------------------
+*   footer
+--------------------------------------------- */
+.footer {
+    background-color: #182987;
+}
+
+/*  footer-pagetop
+--------------------------------------------- */
+.footer-pagetop {
+    position: fixed;
+    right: 50px;
+    bottom: 90px;
+}
+
+@media screen and (max-width: 750px) {
+    .footer-pagetop {
+        right: 7.8125vw;
+        bottom: 14.0625vw;
+    }
+}
+
+@media screen and (orientation: landscape) {
+    .footer-pagetop {
+        right: 15px;
+        bottom: 25px;
+    }
+}
+
+.footer-pagetop__link-text {
+    z-index: 1;
+    display: block;
+    overflow: hidden;
+    padding-top: 58px;
+    width: 58px;
+    height: 0;
+    background-image: url(https://haru20190621-a11y.github.io/nexusguild-lp/demo/p-partners/assets/8fc485c79436.png);
+    background-position: center center;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+}
+
+@media screen and (max-width: 750px) {
+    .footer-pagetop__link-text {
+        margin-right: auto;
+        margin-left: auto;
+        padding-top: 50px;
+        width: 50px;
+    }
+}
+
+/*  footer-copyright
+--------------------------------------------- */
+.footer-copyright {
+    margin-right: auto;
+    margin-left: auto;
+    padding: 20px 0;
+    width: 260px;
+}
+
+@media screen and (max-width: 750px) {
+    .footer-copyright {
+        padding: 6.25vw 0;
+        width: 76.09375vw;
+    }
+}
+
+@media screen and (orientation: landscape) and (max-width: 750px) {
+    .footer-copyright {
+        padding: 2.34375vw 0;
+    }
+}
+
+.footer-copyright img {
+    display: block;
+    width: 100%;
+}
