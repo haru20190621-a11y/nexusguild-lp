@@ -1,0 +1,1519 @@
+@charset "utf-8";
+
+#text-shadow-pop button[data-cmd="pop1"]{
+	background-color: #000000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop2"]{
+	background-color: #444444;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop3"]{
+	background-color: #666666;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop4"]{
+	background-color: #999999;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop5"]{
+	background-color: #cccccc;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop6"]{
+	background-color: #eeeeee;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop7"]{
+	background-color: #f3f3f3;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop8"]{
+	background-color: #ffffff;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop9"]{
+	background-color: #ff0000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop10"]{
+	background-color: #ff9900;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop11"]{
+	background-color: #ffff00;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop12"]{
+	background-color: #00ff00;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop13"]{
+	background-color: #00ffff;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop14"]{
+	background-color: #0000ff;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop15"]{
+	background-color: #9900ff;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop16"]{
+	background-color: #ff00ff;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop17"]{
+	background-color: #f4cccc;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop18"]{
+	background-color: #fce5cd;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop19"]{
+	background-color: #fff2cc;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop20"]{
+	background-color: #d9ead3;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop21"]{
+	background-color: #d0e0e3;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop22"]{
+	background-color: #cfe2f3;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop23"]{
+	background-color: #d9d2e9;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop24"]{
+	background-color: #ead1dc;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop25"]{
+	background-color: #ea9999;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop26"]{
+	background-color: #f9cb9c;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop27"]{
+	background-color: #ffe599;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop28"]{
+	background-color: #b6d7a8;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop29"]{
+	background-color: #a2c4c9;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop30"]{
+	background-color: #9fc5e8;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop31"]{
+	background-color: #b4a7d6;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop32"]{
+	background-color: #d5a6bd;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop33"]{
+	background-color: #e06666;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop34"]{
+	background-color: #f6b26b;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop35"]{
+	background-color: #ffd966;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop36"]{
+	background-color: #93c47d;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop37"]{
+	background-color: #76a5af;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop38"]{
+	background-color: #6fa8dc;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop39"]{
+	background-color: #8e7cc3;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop40"]{
+	background-color: #c27ba0;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop41"]{
+	background-color: #cc0000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop42"]{
+	background-color: #e69138;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop43"]{
+	background-color: #f1c232;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop44"]{
+	background-color: #6aa84f;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop45"]{
+	background-color: #45818e;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop46"]{
+	background-color: #3d85c6;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop47"]{
+	background-color: #674ea7;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop48"]{
+	background-color: #a64d79;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop49"]{
+	background-color: #990000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop50"]{
+	background-color: #b45f06;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop51"]{
+	background-color: #bf9000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop52"]{
+	background-color: #38761d;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop53"]{
+	background-color: #134f5c;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop54"]{
+	background-color: #0b5394;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop55"]{
+	background-color: #351c75;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop56"]{
+	background-color: #741b47;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop57"]{
+	background-color: #660000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop58"]{
+	background-color: #783f04;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop59"]{
+	background-color: #7f6000;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop60"]{
+	background-color: #274e13;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop61"]{
+	background-color: #0c343d;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop62"]{
+	background-color: #073763;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop63"]{
+	background-color: #20124d;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="pop64"]{
+	background-color: #4c1130;
+	width: 32px;
+	height:32px;
+}
+#text-shadow-pop button[data-cmd="Close"]{
+	width: 60px;
+	height:38px;
+	margin: 0px;
+	padding: 0px;
+}
+
+#text-shadow-pop button[data-cmd="Close"] svg{
+	margin: 0px;
+}
+
+#text-shadow-pop button[data-cmd="OK"]{
+	height:38px;
+	margin-left: 10px;
+	width: 38px;
+	padding: 0px 0px 0px 5px;
+}
+
+.fr-popup .fr-buttons .fr-btn{
+	margin:0px!important;
+	padding-left:10px;
+}
+
+.width_box{
+	float: left;
+	margin-left: 10px;
+}
+.width_box select[name="width_box"]{
+	width: 75px;
+}
+.height_box{
+	float: left;
+}
+.height_box select[name="height_box"]{
+	width: 75px;
+}
+.blur_box{
+	float: left;
+}
+.blur_box select[name="blur_box"]{
+	width: 75px;
+}
+
+.fr-popup .custom-layer{
+	margin: 5px 0px;
+	clear: both;
+}
+
+.fr-toolbar .fr-command.fr-btn, .fr-popup .fr-command.fr-btn, .fr-modal .fr-command.fr-btn{
+	-webkit-border-radius:0!important;
+	margin:0px;
+}
+
+.op_box{
+	height: 40px;
+}
+
+.fr-popup .fr-buttons:not(.fr-tabs){
+	padding:10px;
+}
+
+.direct{
+	padding:10px;
+}
+.direct .fr-input-line{
+	width:90px;
+	padding-left: 5px;
+}
+
+.fr-toolbar .fr-command.fr-btn.fr-open{
+	margin-top:0px;
+}
+.fr-toolbar .fr-command.fr-btn svg{
+	width: 20px;
+}
+
+#text-shadow-pop .fr-input-line{
+	width: 110px;
+	float: left;
+}
+
+#text-shadow-pop .fr-action-buttons{
+	padding-top: 18px;
+}
+
+#text-shadow-pop .fr-my-layer{
+	margin:10px;
+	width: 220px;
+}
+
+.fr-toolbar button[data-cmd="fontFamily"] span{
+	width: 90px;
+}
+
+/* froala_editor.pkgd.min.css で強制的に当てたいもの */
+.fr-view a.fr-strong{
+	font-weight:700!important;
+}
+.fr-view a.fr-green{
+	color:green!important;
+}
+
+/* エディタ内のlist-styleを調整 */
+.fr-view ul{
+	list-style-type: disc;
+	padding-left: 1em;
+}
+
+.fr-view ol{
+	list-style-type: decimal;
+	padding-left: 1.2em;
+}
+
+.fr-box{
+	z-index: 1;
+}
+
+.fr-view table.fr-none-borders td,
+.fr-view table.fr-none-borders th {
+    border-style: none;
+}
+
+.fr-toolbar > .fr-btn-grp.fr-float-left{
+	border-right: solid 1px rgba(0,0,0,0.1);
+    margin-right: 0px;
+}
+.fr-toolbar > .fr-btn-grp.fr-float-left:last-child{
+	border-left: none;
+}
+.fr-toolbar.fr-top,.second-toolbar,.fr-toolbar.fr-inline{
+	/* background-color: #cfd1cf; */
+
+/* background-color: #f5f5f5; */
+
+}
+.fr-toolbar.fr-top,.second-toolbar{
+	border-bottom: solid 1px #cdcdcd;
+}
+.fr-toolbar.fr-inline{
+	border-top: solid 1px #cdcdcd;
+}
+.fr-box .fr-counter{
+	color : #333333;
+}
+.fr-box.fr-basic .fr-wrapper{
+	background-color: #EEE;
+}
+
+.fr-toolbar.fr-inline.fr-above{
+	margin-top:-100px;
+}
+.fr-toolbar .ds-icon{
+	display: inline-block;
+	height: 14px;
+	background-repeat: no-repeat;
+}
+.fr-toolbar .ds-icon.ds-letterspacing{
+	background-image: url();
+}
+
+.fr-popup.fr-inline{
+	z-index: 999 !important;
+}
+
+.fr-box.fr-basic .fr-element {
+	padding : 20px 20px 30px 20px;
+}
+
+.fr-popup input[type=radio],
+.fr-popup input[type=checkbox]{
+	display: inline;
+}
+
+/* #dsb_html_pop .fr-my-layer{ */
+.fr-my-layer.dsb_html_pop{
+	margin:5px;
+	width: 400px;
+}
+
+@media (min-width: 768px) {
+  /* #dsb_html_pop .fr-my-layer{ */
+  .fr-my-layer.dsb_html_pop{
+    width: 450px;
+  }
+}
+
+/* font */
+.fr-desktop .ffamily-dropdown-list a.fr-command{
+	background-image: url(https://haru20190621-a11y.github.io/nexusguild-lp/demo/vivax/assets/faf306ab6834.png);
+	background-size: 250px 3090px;
+	width: 250px;
+	height: 30px;
+	background-position: 0px 0px;
+}
+.fr-desktop .ffamily-dropdown-list a.fr-command:hover,
+.fr-desktop .ffamily-dropdown-list a.fr-command:focus
+.fr-desktop .ffamily-dropdown-list a.fr-command.fr-active,
+.fr-command.fr-btn + .fr-dropdown-menu .fr-dropdown-wrapper .fr-dropdown-content .ffamily-dropdown-list a.fr-command.fr-active{
+	background-color: transparent;
+	background-image: url(https://haru20190621-a11y.github.io/nexusguild-lp/demo/vivax/assets/44ff8c7e5e66.png);
+	/* background-color: #eeeeee; */
+	background-size: 250px 3090px;
+}
+
+
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TsukuGoPr5-R{background-position: 0px 0px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TsukuGoPr5-M{background-position: 0px -30px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TsukuGoPro-E{background-position: 0px -60px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinPro-M{background-position: 0px -90px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinPro-B{background-position: 0px -120px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinPro-EB{background-position: 0px -150px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UDKakugo_LargePr6-L{background-position: 0px -180px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UDKakugo_LargePr6-M{background-position: 0px -210px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UDKakugo_LargePr6-B{background-position: 0px -240px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FP-HiraKakuProN-W3{background-position: 0px -270px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FP-HiraKakuProN-W6{background-position: 0px -300px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FP-HiraKakuStdN-W8{background-position: 0px -330px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FUD-TsukuMinR{background-position: 0px -360px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FUD-TsukuMinD{background-position: 0px -390px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FUD-TsukuMinE{background-position: 0px -420px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-DNPShueiMinPr6N-L{background-position: 0px -450px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-DNPShueiMinPr6N-M{background-position: 0px -480px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-DNPShueiMinPr6N-B{background-position: 0px -510px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaUDMinKBPro-Th{background-position: 0px -540px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaUDMinKBPro-Md{background-position: 0px -570px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaUDMinKBPro-Db{background-position: 0px -600px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TsukuARdGothicStd-R{background-position: 0px -630px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TsukuARdGothicStd-M{background-position: 0px -660px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TsukuARdGothicStd-E{background-position: 0px -690px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UDMarugo_LargePr6-M{background-position: 0px -720px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UDMarugo_LargePr6-DB{background-position: 0px -750px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UDMarugo_LargePr6-B{background-position: 0px -780px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaTxtPro-Db{background-position: 0px -810px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaTxtPro-Eb{background-position: 0px -840px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaKaiPro-Db{background-position: 0px -870px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaKai-Eb{background-position: 0px -900px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FGyoshoStd-B{background-position: 0px -930px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-GFGyoshoStd-E{background-position: 0px -960px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KakureiStd-M{background-position: 0px -990px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KakureiStd-EB{background-position: 0px -1020px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KleePro-M{background-position: 0px -1050px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KleePro-DB{background-position: 0px -1080px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-SkipStd-M{background-position: 0px -1110px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-SkipStd-B{background-position: 0px -1140px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaKPOP-Bd{background-position: 0px -1170px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-IwaKPOP-Eb{background-position: 0px -1200px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinHimawariPro-M{background-position: 0px -1230px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinHimawariPro-B{background-position: 0px -1260px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-SeuratCapiePro-M{background-position: 0px -1290px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-SeuratCapiePro-EB{background-position: 0px -1320px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinMariaPro-DB{background-position: 0px -1350px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinMariaPro-EB{background-position: 0px -1380px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HummingStd-M{background-position: 0px -1410px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HummingStd-B{background-position: 0px -1440px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-NudMotoyaAporoStd-W3{background-position: 0px -1470px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-NudMotoyaAporoStd-W6{background-position: 0px -1500px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinNTLGPro-M{background-position: 0px -1530px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RodinNTLGPro-B{background-position: 0px -1560px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MaruMaruGothicBSrStdNR{background-position: 0px -1590px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-iroha23kaedeStdN{background-position: 0px -1620px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-iroha24matuStdN{background-position: 0px -1650px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-iroha31nireStdN{background-position: 0px -1680px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-AraletStd-DB{background-position: 0px -1710px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MatisseElegantoPro-B{background-position: 0px -1740px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MtySousyokuLiMrJis-W6{background-position: 0px -1770px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-BabyPopStd-EB{background-position: 0px -1800px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-YurukaStd-UB{background-position: 0px -1830px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KurokaneStd-EB{background-position: 0px -1860px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-CaratStd-UB{background-position: 0px -1890px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-RaglanPunchStd-UB{background-position: 0px -1920px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MaruminOldStdNR{background-position: 0px -1950px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MaruminTikumaStdNR{background-position: 0px -1980px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-YujiShukuStdR{background-position: 0px -2010px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-YujiBokuStdR{background-position: 0px -2040px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HakuuStd-R{background-position: 0px -2070px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KyoMadokaKanalargeStd-R{background-position: 0px -2100px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-KasumiStd-U{background-position: 0px -2130px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-BukotsuStd-U{background-position: 0px -2160px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-OedKtrStd-E{background-position: 0px -2190px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HiraginoKakuGothicPro{background-position: 0px -2220px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-Meiryo{background-position: 0px -2250px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-Gothic{background-position: 0px -2280px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-Mincho{background-position: 0px -2310px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MSGothic{background-position: 0px -2340px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MSPGothic{background-position: 0px -2370px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HiraginoMinchoPro{background-position: 0px -2400px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MSMincho{background-position: 0px -2430px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-MSPMincho{background-position: 0px -2460px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-ComicSansMS{background-position: 0px -2490px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-CourierNew{background-position: 0px -2520px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-Tahoma{background-position: 0px -2550px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-TimesNewRoman{background-position: 0px -2580px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-Verdana{background-position: 0px -2610px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-FuturaScript{background-position: 0px -2640px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-AvenirLTPro-Roman{background-position: 0px -2670px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HelveticaNeueLTPro-Roman{background-position: 0px -2700px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-HelveticaNeueLTPro-Th{background-position: 0px -2730px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-PalatinoNovaPro-Medium{background-position: 0px -2760px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-BellMTPro-SemiBold{background-position: 0px -2790px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-BodoniTweITCPro-Book{background-position: 0px -2820px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-BodoniTweITCPro-BookItalic{background-position: 0px -2850px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-DINNextLTPro-Condensed{background-position: 0px -2880px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-DINNextLTPro-Bold{background-position: 0px -2910px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-DINNextRoundedLTPro-Bold{background-position: 0px -2940px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-UniversNextPro-Medium{background-position: 0px -2970px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-OptimaLTPro-Roman{background-position: 0px -3000px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-Between3-ExtraLightItalic{background-position: 0px -3030px;}
+.fr-desktop .ffamily-dropdown-list a.fr-command.ffamily-AmericanTypewriterITCPro-BdIt{background-position: 0px -3060px;}
+
+
+.fr-popup .fr-icon.fr-emoji{
+	background-image: url(https://haru20190621-a11y.github.io/nexusguild-lp/demo/vivax/assets/c7bd427d5cf2.png);
+/*	background-size: 1080px 1080px;*/
+	width: 36px;
+	height: 36px;
+	background-position: 0px 0px;
+	padding: 0;
+}
+.fr-popup .fr-icon.fr-emoji:hover{
+	background-image: url(https://haru20190621-a11y.github.io/nexusguild-lp/demo/vivax/assets/88e8575ca074.png);
+}
+
+.fr-popup .fr-icon.fr-emoji.kaomoji001{background-position: 0px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji002{background-position: -36px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji003{background-position: -72px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji004{background-position: -108px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji005{background-position: -144px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji006{background-position: -180px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji007{background-position: -216px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji008{background-position: -252px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji009{background-position: -288px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji010{background-position: -324px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji011{background-position: -360px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji012{background-position: -396px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji013{background-position: -432px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji014{background-position: -468px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji015{background-position: -504px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji016{background-position: -540px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji017{background-position: -576px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji018{background-position: -612px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji019{background-position: -648px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji020{background-position: -684px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji021{background-position: -720px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji022{background-position: -756px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji023{background-position: -792px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji024{background-position: -828px 0px;}
+.fr-popup .fr-icon.fr-emoji.kaomoji025{background-position: -864px 0px;}
+.fr-popup .fr-icon.fr-emoji.sign001{background-position: -900px 0px;}
+.fr-popup .fr-icon.fr-emoji.sign002{background-position: -936px 0px;}
+.fr-popup .fr-icon.fr-emoji.sign003{background-position: -972px 0px;}
+.fr-popup .fr-icon.fr-emoji.sign004{background-position: -1008px 0px;}
+.fr-popup .fr-icon.fr-emoji.sign005{background-position: -1044px 0px;}
+.fr-popup .fr-icon.fr-emoji.sign006{background-position: 0px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign007{background-position: -36px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign008{background-position: -72px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign009{background-position: -108px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign010{background-position: -144px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign011{background-position: -180px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign012{background-position: -216px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign013{background-position: -252px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign014{background-position: -288px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign015{background-position: -324px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign016{background-position: -360px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign017{background-position: -396px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign018{background-position: -432px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign019{background-position: -468px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign020{background-position: -504px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign021{background-position: -540px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign022{background-position: -576px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign023{background-position: -612px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign024{background-position: -648px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign025{background-position: -684px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign026{background-position: -720px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign027{background-position: -756px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign028{background-position: -792px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign029{background-position: -828px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign030{background-position: -864px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign031{background-position: -900px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign032{background-position: -936px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign033{background-position: -972px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign034{background-position: -1008px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign035{background-position: -1044px -36px;}
+.fr-popup .fr-icon.fr-emoji.sign036{background-position: 0px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign037{background-position: -36px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign038{background-position: -72px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign039{background-position: -108px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign040{background-position: -144px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign041{background-position: -180px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign042{background-position: -216px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign043{background-position: -252px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign044{background-position: -288px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign045{background-position: -324px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign046{background-position: -360px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign047{background-position: -396px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign048{background-position: -432px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign049{background-position: -468px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign050{background-position: -504px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign051{background-position: -540px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign052{background-position: -576px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign053{background-position: -612px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign054{background-position: -648px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign055{background-position: -684px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign056{background-position: -720px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign057{background-position: -756px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign058{background-position: -792px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign059{background-position: -828px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign060{background-position: -864px -72px;}
+.fr-popup .fr-icon.fr-emoji.sign061{background-position: -900px -72px;}
+.fr-popup .fr-icon.fr-emoji.number001{background-position: -936px -72px;}
+.fr-popup .fr-icon.fr-emoji.number002{background-position: -972px -72px;}
+.fr-popup .fr-icon.fr-emoji.number003{background-position: -1008px -72px;}
+.fr-popup .fr-icon.fr-emoji.number004{background-position: -1044px -72px;}
+.fr-popup .fr-icon.fr-emoji.number005{background-position: 0px -108px;}
+.fr-popup .fr-icon.fr-emoji.number006{background-position: -36px -108px;}
+.fr-popup .fr-icon.fr-emoji.number007{background-position: -72px -108px;}
+.fr-popup .fr-icon.fr-emoji.number008{background-position: -108px -108px;}
+.fr-popup .fr-icon.fr-emoji.number009{background-position: -144px -108px;}
+.fr-popup .fr-icon.fr-emoji.number010{background-position: -180px -108px;}
+.fr-popup .fr-icon.fr-emoji.number011{background-position: -216px -108px;}
+.fr-popup .fr-icon.fr-emoji.number012{background-position: -252px -108px;}
+.fr-popup .fr-icon.fr-emoji.number013{background-position: -288px -108px;}
+.fr-popup .fr-icon.fr-emoji.number014{background-position: -324px -108px;}
+.fr-popup .fr-icon.fr-emoji.number015{background-position: -360px -108px;}
+.fr-popup .fr-icon.fr-emoji.number016{background-position: -396px -108px;}
+.fr-popup .fr-icon.fr-emoji.number017{background-position: -432px -108px;}
+.fr-popup .fr-icon.fr-emoji.number018{background-position: -468px -108px;}
+.fr-popup .fr-icon.fr-emoji.number019{background-position: -504px -108px;}
+.fr-popup .fr-icon.fr-emoji.number020{background-position: -540px -108px;}
+.fr-popup .fr-icon.fr-emoji.number021{background-position: -576px -108px;}
+.fr-popup .fr-icon.fr-emoji.number022{background-position: -612px -108px;}
+.fr-popup .fr-icon.fr-emoji.number023{background-position: -648px -108px;}
+.fr-popup .fr-icon.fr-emoji.number024{background-position: -684px -108px;}
+.fr-popup .fr-icon.fr-emoji.number025{background-position: -720px -108px;}
+.fr-popup .fr-icon.fr-emoji.number026{background-position: -756px -108px;}
+.fr-popup .fr-icon.fr-emoji.number027{background-position: -792px -108px;}
+.fr-popup .fr-icon.fr-emoji.number028{background-position: -828px -108px;}
+.fr-popup .fr-icon.fr-emoji.number029{background-position: -864px -108px;}
+.fr-popup .fr-icon.fr-emoji.item001{background-position: -900px -108px;}
+.fr-popup .fr-icon.fr-emoji.item002{background-position: -936px -108px;}
+.fr-popup .fr-icon.fr-emoji.item003{background-position: -972px -108px;}
+.fr-popup .fr-icon.fr-emoji.item004{background-position: -1008px -108px;}
+.fr-popup .fr-icon.fr-emoji.item005{background-position: -1044px -108px;}
+.fr-popup .fr-icon.fr-emoji.item006{background-position: 0px -144px;}
+.fr-popup .fr-icon.fr-emoji.item007{background-position: -36px -144px;}
+.fr-popup .fr-icon.fr-emoji.item008{background-position: -72px -144px;}
+.fr-popup .fr-icon.fr-emoji.item009{background-position: -108px -144px;}
+.fr-popup .fr-icon.fr-emoji.item010{background-position: -144px -144px;}
+.fr-popup .fr-icon.fr-emoji.item011{background-position: -180px -144px;}
+.fr-popup .fr-icon.fr-emoji.item012{background-position: -216px -144px;}
+.fr-popup .fr-icon.fr-emoji.item013{background-position: -252px -144px;}
+.fr-popup .fr-icon.fr-emoji.item014{background-position: -288px -144px;}
+.fr-popup .fr-icon.fr-emoji.item015{background-position: -324px -144px;}
+.fr-popup .fr-icon.fr-emoji.item016{background-position: -360px -144px;}
+.fr-popup .fr-icon.fr-emoji.item017{background-position: -396px -144px;}
+.fr-popup .fr-icon.fr-emoji.item018{background-position: -432px -144px;}
+.fr-popup .fr-icon.fr-emoji.item019{background-position: -468px -144px;}
+.fr-popup .fr-icon.fr-emoji.item020{background-position: -504px -144px;}
+.fr-popup .fr-icon.fr-emoji.item021{background-position: -540px -144px;}
+.fr-popup .fr-icon.fr-emoji.item022{background-position: -576px -144px;}
+.fr-popup .fr-icon.fr-emoji.item023{background-position: -612px -144px;}
+.fr-popup .fr-icon.fr-emoji.item024{background-position: -648px -144px;}
+.fr-popup .fr-icon.fr-emoji.item025{background-position: -684px -144px;}
+.fr-popup .fr-icon.fr-emoji.item026{background-position: -720px -144px;}
+.fr-popup .fr-icon.fr-emoji.item027{background-position: -756px -144px;}
+.fr-popup .fr-icon.fr-emoji.item028{background-position: -792px -144px;}
+.fr-popup .fr-icon.fr-emoji.item029{background-position: -828px -144px;}
+.fr-popup .fr-icon.fr-emoji.item030{background-position: -864px -144px;}
+.fr-popup .fr-icon.fr-emoji.item031{background-position: -900px -144px;}
+.fr-popup .fr-icon.fr-emoji.item032{background-position: -936px -144px;}
+.fr-popup .fr-icon.fr-emoji.item033{background-position: -972px -144px;}
+.fr-popup .fr-icon.fr-emoji.item034{background-position: -1008px -144px;}
+.fr-popup .fr-icon.fr-emoji.item035{background-position: -1044px -144px;}
+.fr-popup .fr-icon.fr-emoji.item036{background-position: 0px -180px;}
+.fr-popup .fr-icon.fr-emoji.item037{background-position: -36px -180px;}
+.fr-popup .fr-icon.fr-emoji.item038{background-position: -72px -180px;}
+.fr-popup .fr-icon.fr-emoji.item039{background-position: -108px -180px;}
+.fr-popup .fr-icon.fr-emoji.item040{background-position: -144px -180px;}
+.fr-popup .fr-icon.fr-emoji.item041{background-position: -180px -180px;}
+.fr-popup .fr-icon.fr-emoji.item042{background-position: -216px -180px;}
+.fr-popup .fr-icon.fr-emoji.item043{background-position: -252px -180px;}
+.fr-popup .fr-icon.fr-emoji.item044{background-position: -288px -180px;}
+.fr-popup .fr-icon.fr-emoji.item045{background-position: -324px -180px;}
+.fr-popup .fr-icon.fr-emoji.item046{background-position: -360px -180px;}
+.fr-popup .fr-icon.fr-emoji.item047{background-position: -396px -180px;}
+.fr-popup .fr-icon.fr-emoji.item048{background-position: -432px -180px;}
+.fr-popup .fr-icon.fr-emoji.item049{background-position: -468px -180px;}
+.fr-popup .fr-icon.fr-emoji.item050{background-position: -504px -180px;}
+.fr-popup .fr-icon.fr-emoji.item051{background-position: -540px -180px;}
+.fr-popup .fr-icon.fr-emoji.item052{background-position: -576px -180px;}
+.fr-popup .fr-icon.fr-emoji.item053{background-position: -612px -180px;}
+.fr-popup .fr-icon.fr-emoji.item054{background-position: -648px -180px;}
+.fr-popup .fr-icon.fr-emoji.item055{background-position: -684px -180px;}
+.fr-popup .fr-icon.fr-emoji.item056{background-position: -720px -180px;}
+.fr-popup .fr-icon.fr-emoji.item057{background-position: -756px -180px;}
+.fr-popup .fr-icon.fr-emoji.item058{background-position: -792px -180px;}
+.fr-popup .fr-icon.fr-emoji.item059{background-position: -828px -180px;}
+.fr-popup .fr-icon.fr-emoji.item060{background-position: -864px -180px;}
+.fr-popup .fr-icon.fr-emoji.item061{background-position: -900px -180px;}
+.fr-popup .fr-icon.fr-emoji.item062{background-position: -936px -180px;}
+.fr-popup .fr-icon.fr-emoji.item063{background-position: -972px -180px;}
+.fr-popup .fr-icon.fr-emoji.item064{background-position: -1008px -180px;}
+.fr-popup .fr-icon.fr-emoji.item065{background-position: -1044px -180px;}
+.fr-popup .fr-icon.fr-emoji.item066{background-position: 0px -216px;}
+.fr-popup .fr-icon.fr-emoji.item067{background-position: -36px -216px;}
+.fr-popup .fr-icon.fr-emoji.item068{background-position: -72px -216px;}
+.fr-popup .fr-icon.fr-emoji.item069{background-position: -108px -216px;}
+.fr-popup .fr-icon.fr-emoji.item070{background-position: -144px -216px;}
+.fr-popup .fr-icon.fr-emoji.item071{background-position: -180px -216px;}
+.fr-popup .fr-icon.fr-emoji.item072{background-position: -216px -216px;}
+.fr-popup .fr-icon.fr-emoji.item073{background-position: -252px -216px;}
+.fr-popup .fr-icon.fr-emoji.item074{background-position: -288px -216px;}
+.fr-popup .fr-icon.fr-emoji.item075{background-position: -324px -216px;}
+.fr-popup .fr-icon.fr-emoji.item076{background-position: -360px -216px;}
+.fr-popup .fr-icon.fr-emoji.item077{background-position: -396px -216px;}
+.fr-popup .fr-icon.fr-emoji.item078{background-position: -432px -216px;}
+.fr-popup .fr-icon.fr-emoji.item079{background-position: -468px -216px;}
+.fr-popup .fr-icon.fr-emoji.item080{background-position: -504px -216px;}
+.fr-popup .fr-icon.fr-emoji.item081{background-position: -540px -216px;}
+.fr-popup .fr-icon.fr-emoji.item082{background-position: -576px -216px;}
+.fr-popup .fr-icon.fr-emoji.item083{background-position: -612px -216px;}
+.fr-popup .fr-icon.fr-emoji.item084{background-position: -648px -216px;}
+.fr-popup .fr-icon.fr-emoji.item085{background-position: -684px -216px;}
+.fr-popup .fr-icon.fr-emoji.item086{background-position: -720px -216px;}
+.fr-popup .fr-icon.fr-emoji.item087{background-position: -756px -216px;}
+.fr-popup .fr-icon.fr-emoji.item088{background-position: -792px -216px;}
+.fr-popup .fr-icon.fr-emoji.item089{background-position: -828px -216px;}
+.fr-popup .fr-icon.fr-emoji.item090{background-position: -864px -216px;}
+.fr-popup .fr-icon.fr-emoji.item091{background-position: -900px -216px;}
+.fr-popup .fr-icon.fr-emoji.item092{background-position: -936px -216px;}
+.fr-popup .fr-icon.fr-emoji.item093{background-position: -972px -216px;}
+.fr-popup .fr-icon.fr-emoji.item094{background-position: -1008px -216px;}
+.fr-popup .fr-icon.fr-emoji.item095{background-position: -1044px -216px;}
+.fr-popup .fr-icon.fr-emoji.item096{background-position: 0px -252px;}
+.fr-popup .fr-icon.fr-emoji.item097{background-position: -36px -252px;}
+.fr-popup .fr-icon.fr-emoji.item098{background-position: -72px -252px;}
+.fr-popup .fr-icon.fr-emoji.item099{background-position: -108px -252px;}
+.fr-popup .fr-icon.fr-emoji.item101{background-position: -144px -252px;}
+.fr-popup .fr-icon.fr-emoji.item102{background-position: -180px -252px;}
+.fr-popup .fr-icon.fr-emoji.item103{background-position: -216px -252px;}
+.fr-popup .fr-icon.fr-emoji.item104{background-position: -252px -252px;}
+.fr-popup .fr-icon.fr-emoji.item105{background-position: -288px -252px;}
+.fr-popup .fr-icon.fr-emoji.item106{background-position: -324px -252px;}
+.fr-popup .fr-icon.fr-emoji.item107{background-position: -360px -252px;}
+.fr-popup .fr-icon.fr-emoji.item108{background-position: -396px -252px;}
+.fr-popup .fr-icon.fr-emoji.item109{background-position: -432px -252px;}
+.fr-popup .fr-icon.fr-emoji.item110{background-position: -468px -252px;}
+.fr-popup .fr-icon.fr-emoji.item111{background-position: -504px -252px;}
+.fr-popup .fr-icon.fr-emoji.item112{background-position: -540px -252px;}
+.fr-popup .fr-icon.fr-emoji.item113{background-position: -576px -252px;}
+.fr-popup .fr-icon.fr-emoji.item114{background-position: -612px -252px;}
+.fr-popup .fr-icon.fr-emoji.item115{background-position: -648px -252px;}
+.fr-popup .fr-icon.fr-emoji.item116{background-position: -684px -252px;}
+.fr-popup .fr-icon.fr-emoji.item117{background-position: -720px -252px;}
+.fr-popup .fr-icon.fr-emoji.item118{background-position: -756px -252px;}
+.fr-popup .fr-icon.fr-emoji.item119{background-position: -792px -252px;}
+.fr-popup .fr-icon.fr-emoji.item120{background-position: -828px -252px;}
+.fr-popup .fr-icon.fr-emoji.item121{background-position: -864px -252px;}
+.fr-popup .fr-icon.fr-emoji.item122{background-position: -900px -252px;}
+.fr-popup .fr-icon.fr-emoji.item123{background-position: -936px -252px;}
+.fr-popup .fr-icon.fr-emoji.item124{background-position: -972px -252px;}
+.fr-popup .fr-icon.fr-emoji.item125{background-position: -1008px -252px;}
+.fr-popup .fr-icon.fr-emoji.item126{background-position: -1044px -252px;}
+.fr-popup .fr-icon.fr-emoji.item127{background-position: 0px -288px;}
+.fr-popup .fr-icon.fr-emoji.item128{background-position: -36px -288px;}
+.fr-popup .fr-icon.fr-emoji.item129{background-position: -72px -288px;}
+.fr-popup .fr-icon.fr-emoji.item130{background-position: -108px -288px;}
+.fr-popup .fr-icon.fr-emoji.item131{background-position: -144px -288px;}
+.fr-popup .fr-icon.fr-emoji.item132{background-position: -180px -288px;}
+.fr-popup .fr-icon.fr-emoji.item133{background-position: -216px -288px;}
+.fr-popup .fr-icon.fr-emoji.item134{background-position: -252px -288px;}
+.fr-popup .fr-icon.fr-emoji.item135{background-position: -288px -288px;}
+.fr-popup .fr-icon.fr-emoji.item136{background-position: -324px -288px;}
+.fr-popup .fr-icon.fr-emoji.item137{background-position: -360px -288px;}
+.fr-popup .fr-icon.fr-emoji.item138{background-position: -396px -288px;}
+.fr-popup .fr-icon.fr-emoji.item139{background-position: -432px -288px;}
+.fr-popup .fr-icon.fr-emoji.item140{background-position: -468px -288px;}
+.fr-popup .fr-icon.fr-emoji.item141{background-position: -504px -288px;}
+.fr-popup .fr-icon.fr-emoji.item142{background-position: -540px -288px;}
+.fr-popup .fr-icon.fr-emoji.item143{background-position: -576px -288px;}
+.fr-popup .fr-icon.fr-emoji.item144{background-position: -612px -288px;}
+.fr-popup .fr-icon.fr-emoji.item145{background-position: -648px -288px;}
+.fr-popup .fr-icon.fr-emoji.item146{background-position: -684px -288px;}
+.fr-popup .fr-icon.fr-emoji.item147{background-position: -720px -288px;}
+.fr-popup .fr-icon.fr-emoji.item148{background-position: -756px -288px;}
+.fr-popup .fr-icon.fr-emoji.item149{background-position: -792px -288px;}
+.fr-popup .fr-icon.fr-emoji.item150{background-position: -828px -288px;}
+.fr-popup .fr-icon.fr-emoji.item151{background-position: -864px -288px;}
+.fr-popup .fr-icon.fr-emoji.item152{background-position: -900px -288px;}
+.fr-popup .fr-icon.fr-emoji.item153{background-position: -936px -288px;}
+.fr-popup .fr-icon.fr-emoji.item154{background-position: -972px -288px;}
+.fr-popup .fr-icon.fr-emoji.item155{background-position: -1008px -288px;}
+.fr-popup .fr-icon.fr-emoji.item156{background-position: -1044px -288px;}
+.fr-popup .fr-icon.fr-emoji.norimono001{background-position: 0px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono002{background-position: -36px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono003{background-position: -72px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono004{background-position: -108px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono005{background-position: -144px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono006{background-position: -180px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono007{background-position: -216px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono008{background-position: -252px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono009{background-position: -288px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono010{background-position: -324px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono011{background-position: -360px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono012{background-position: -396px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono013{background-position: -432px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono014{background-position: -468px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono015{background-position: -504px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono016{background-position: -540px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono017{background-position: -576px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono018{background-position: -612px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono019{background-position: -648px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono020{background-position: -684px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono021{background-position: -720px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono022{background-position: -756px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono023{background-position: -792px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono024{background-position: -828px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono025{background-position: -864px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono026{background-position: -900px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono027{background-position: -936px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono028{background-position: -972px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono029{background-position: -1008px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono030{background-position: -1044px -324px;}
+.fr-popup .fr-icon.fr-emoji.norimono031{background-position: 0px -360px;}
+.fr-popup .fr-icon.fr-emoji.regular_smile{background-position: -36px -360px;}
+.fr-popup .fr-icon.fr-emoji.sad_smile{background-position: -72px -360px;}
+.fr-popup .fr-icon.fr-emoji.wink_smile{background-position: -108px -360px;}
+.fr-popup .fr-icon.fr-emoji.teeth_smile{background-position: -144px -360px;}
+.fr-popup .fr-icon.fr-emoji.confused_smile{background-position: -180px -360px;}
+.fr-popup .fr-icon.fr-emoji.tounge_smile{background-position: -216px -360px;}
+.fr-popup .fr-icon.fr-emoji.embaressed_smile{background-position: -252px -360px;}
+.fr-popup .fr-icon.fr-emoji.omg_smile{background-position: -288px -360px;}
+.fr-popup .fr-icon.fr-emoji.whatchutalkingabout_smile{background-position: -324px -360px;}
+.fr-popup .fr-icon.fr-emoji.angry_smile{background-position: -360px -360px;}
+.fr-popup .fr-icon.fr-emoji.angel_smile{background-position: -396px -360px;}
+.fr-popup .fr-icon.fr-emoji.shades_smile{background-position: -432px -360px;}
+.fr-popup .fr-icon.fr-emoji.devil_smile{background-position: -468px -360px;}
+.fr-popup .fr-icon.fr-emoji.cry_smile{background-position: -504px -360px;}
+.fr-popup .fr-icon.fr-emoji.lightbulb{background-position: -540px -360px;}
+.fr-popup .fr-icon.fr-emoji.thumbs_down{background-position: -576px -360px;}
+.fr-popup .fr-icon.fr-emoji.thumbs_up{background-position: -612px -360px;}
+.fr-popup .fr-icon.fr-emoji.heart{background-position: -648px -360px;}
+.fr-popup .fr-icon.fr-emoji.broken_heart{background-position: -684px -360px;}
+.fr-popup .fr-icon.fr-emoji.kiss{background-position: -720px -360px;}
+.fr-popup .fr-icon.fr-emoji.envelope{background-position: -756px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_001{background-position: -792px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_002{background-position: -828px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_003{background-position: -864px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_004{background-position: -900px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_005{background-position: -936px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_006{background-position: -972px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_007{background-position: -1008px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_008{background-position: -1044px -360px;}
+.fr-popup .fr-icon.fr-emoji.icon_009{background-position: 0px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_010{background-position: -36px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_011{background-position: -72px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_012{background-position: -108px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_013{background-position: -144px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_014{background-position: -180px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_015{background-position: -216px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_016{background-position: -252px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_017{background-position: -288px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_018{background-position: -324px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_019{background-position: -360px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_020{background-position: -396px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_021{background-position: -432px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_022{background-position: -468px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_023{background-position: -504px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_024{background-position: -540px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_025{background-position: -576px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_026{background-position: -612px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_027{background-position: -648px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_028{background-position: -684px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_029{background-position: -720px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_030{background-position: -756px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_031{background-position: -792px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_032{background-position: -828px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_033{background-position: -864px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_034{background-position: -900px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_035{background-position: -936px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_036{background-position: -972px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_037{background-position: -1008px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_038{background-position: -1044px -396px;}
+.fr-popup .fr-icon.fr-emoji.icon_039{background-position: 0px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_040{background-position: -36px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_041{background-position: -72px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_042{background-position: -108px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_043{background-position: -144px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_044{background-position: -180px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_045{background-position: -216px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_046{background-position: -252px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_047{background-position: -288px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_048{background-position: -324px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_049{background-position: -360px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_050{background-position: -396px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_051{background-position: -432px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_052{background-position: -468px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_053{background-position: -504px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_054{background-position: -540px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_055{background-position: -576px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_056{background-position: -612px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_057{background-position: -648px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_058{background-position: -684px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_059{background-position: -720px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_060{background-position: -756px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_061{background-position: -792px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_062{background-position: -828px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_063{background-position: -864px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_064{background-position: -900px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_065{background-position: -936px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_066{background-position: -972px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_067{background-position: -1008px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_068{background-position: -1044px -432px;}
+.fr-popup .fr-icon.fr-emoji.icon_069{background-position: 0px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_070{background-position: -36px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_071{background-position: -72px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_072{background-position: -108px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_073{background-position: -144px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_074{background-position: -180px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_075{background-position: -216px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_076{background-position: -252px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_077{background-position: -288px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_078{background-position: -324px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_079{background-position: -360px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_080{background-position: -396px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_081{background-position: -432px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_082{background-position: -468px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_083{background-position: -504px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_084{background-position: -540px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_085{background-position: -576px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_086{background-position: -612px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_087{background-position: -648px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_088{background-position: -684px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_089{background-position: -720px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_090{background-position: -756px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_091{background-position: -792px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_092{background-position: -828px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_093{background-position: -864px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_094{background-position: -900px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_095{background-position: -936px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_096{background-position: -972px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_097{background-position: -1008px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_098{background-position: -1044px -468px;}
+.fr-popup .fr-icon.fr-emoji.icon_099{background-position: 0px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_100{background-position: -36px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_101{background-position: -72px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_102{background-position: -108px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_103{background-position: -144px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_104{background-position: -180px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_105{background-position: -216px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_106{background-position: -252px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_107{background-position: -288px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_108{background-position: -324px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_109{background-position: -360px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_110{background-position: -396px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_111{background-position: -432px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_112{background-position: -468px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_113{background-position: -504px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_114{background-position: -540px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_115{background-position: -576px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_116{background-position: -612px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_117{background-position: -648px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_118{background-position: -684px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_119{background-position: -720px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_120{background-position: -756px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_121{background-position: -792px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_122{background-position: -828px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_123{background-position: -864px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_124{background-position: -900px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_125{background-position: -936px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_126{background-position: -972px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_127{background-position: -1008px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_128{background-position: -1044px -504px;}
+.fr-popup .fr-icon.fr-emoji.icon_129{background-position: 0px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_130{background-position: -36px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_131{background-position: -72px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_132{background-position: -108px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_133{background-position: -144px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_134{background-position: -180px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_135{background-position: -216px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_136{background-position: -252px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_137{background-position: -288px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_138{background-position: -324px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_139{background-position: -360px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_140{background-position: -396px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_141{background-position: -432px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_142{background-position: -468px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_143{background-position: -504px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_144{background-position: -540px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_145{background-position: -576px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_146{background-position: -612px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_147{background-position: -648px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_148{background-position: -684px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_149{background-position: -720px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_150{background-position: -756px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_151{background-position: -792px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_152{background-position: -828px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_153{background-position: -864px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_154{background-position: -900px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_155{background-position: -936px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_156{background-position: -972px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_157{background-position: -1008px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_158{background-position: -1044px -540px;}
+.fr-popup .fr-icon.fr-emoji.icon_159{background-position: 0px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_160{background-position: -36px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_161{background-position: -72px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_162{background-position: -108px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_163{background-position: -144px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_164{background-position: -180px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_165{background-position: -216px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_166{background-position: -252px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_167{background-position: -288px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_168{background-position: -324px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_169{background-position: -360px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_170{background-position: -396px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_171{background-position: -432px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_172{background-position: -468px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_173{background-position: -504px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_174{background-position: -540px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_175{background-position: -576px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_176{background-position: -612px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_177{background-position: -648px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_178{background-position: -684px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_179{background-position: -720px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_180{background-position: -756px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_181{background-position: -792px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_182{background-position: -828px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_183{background-position: -864px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_184{background-position: -900px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_185{background-position: -936px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_186{background-position: -972px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_187{background-position: -1008px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_188{background-position: -1044px -576px;}
+.fr-popup .fr-icon.fr-emoji.icon_189{background-position: 0px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_190{background-position: -36px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_191{background-position: -72px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_192{background-position: -108px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_193{background-position: -144px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_194{background-position: -180px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_195{background-position: -216px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_196{background-position: -252px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_197{background-position: -288px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_198{background-position: -324px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_199{background-position: -360px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_200{background-position: -396px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_201{background-position: -432px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_202{background-position: -468px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_203{background-position: -504px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_204{background-position: -540px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_205{background-position: -576px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_206{background-position: -612px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_207{background-position: -648px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_208{background-position: -684px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_209{background-position: -720px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_210{background-position: -756px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_211{background-position: -792px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_212{background-position: -828px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_213{background-position: -864px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_214{background-position: -900px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_215{background-position: -936px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_216{background-position: -972px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_217{background-position: -1008px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_218{background-position: -1044px -612px;}
+.fr-popup .fr-icon.fr-emoji.icon_219{background-position: 0px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_220{background-position: -36px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_221{background-position: -72px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_222{background-position: -108px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_223{background-position: -144px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_224{background-position: -180px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_225{background-position: -216px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_226{background-position: -252px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_227{background-position: -288px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_228{background-position: -324px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_229{background-position: -360px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_230{background-position: -396px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_231{background-position: -432px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_232{background-position: -468px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_233{background-position: -504px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_234{background-position: -540px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_235{background-position: -576px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_236{background-position: -612px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_237{background-position: -648px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_238{background-position: -684px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_239{background-position: -720px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_240{background-position: -756px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_241{background-position: -792px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_242{background-position: -828px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_243{background-position: -864px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_244{background-position: -900px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_245{background-position: -936px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_246{background-position: -972px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_247{background-position: -1008px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_248{background-position: -1044px -648px;}
+.fr-popup .fr-icon.fr-emoji.icon_249{background-position: 0px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_250{background-position: -36px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_251{background-position: -72px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_252{background-position: -108px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_253{background-position: -144px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_254{background-position: -180px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_255{background-position: -216px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_256{background-position: -252px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_257{background-position: -288px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_258{background-position: -324px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_259{background-position: -360px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_260{background-position: -396px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_261{background-position: -432px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_262{background-position: -468px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_263{background-position: -504px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_264{background-position: -540px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_265{background-position: -576px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_266{background-position: -612px -684px;}
+.fr-popup .fr-icon.fr-emoji.icon_267{background-position: -648px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_001{background-position: -684px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_002{background-position: -720px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_003{background-position: -756px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_004{background-position: -792px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_005{background-position: -828px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_006{background-position: -864px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_007{background-position: -900px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_008{background-position: -936px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_009{background-position: -972px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_010{background-position: -1008px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_011{background-position: -1044px -684px;}
+.fr-popup .fr-icon.fr-emoji.e_012{background-position: 0px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_013{background-position: -36px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_014{background-position: -72px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_015{background-position: -108px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_016{background-position: -144px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_017{background-position: -180px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_018{background-position: -216px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_019{background-position: -252px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_020{background-position: -288px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_021{background-position: -324px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_022{background-position: -360px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_023{background-position: -396px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_024{background-position: -432px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_025{background-position: -468px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_026{background-position: -504px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_027{background-position: -540px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_028{background-position: -576px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_029{background-position: -612px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_030{background-position: -648px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_031{background-position: -684px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_032{background-position: -720px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_033{background-position: -756px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_034{background-position: -792px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_035{background-position: -828px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_036{background-position: -864px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_037{background-position: -900px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_038{background-position: -936px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_039{background-position: -972px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_040{background-position: -1008px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_041{background-position: -1044px -720px;}
+.fr-popup .fr-icon.fr-emoji.e_042{background-position: 0px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_043{background-position: -36px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_044{background-position: -72px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_045{background-position: -108px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_046{background-position: -144px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_047{background-position: -180px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_048{background-position: -216px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_049{background-position: -252px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_050{background-position: -288px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_051{background-position: -324px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_052{background-position: -360px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_053{background-position: -396px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_054{background-position: -432px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_055{background-position: -468px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_056{background-position: -504px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_057{background-position: -540px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_058{background-position: -576px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_059{background-position: -612px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_060{background-position: -648px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_061{background-position: -684px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_062{background-position: -720px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_063{background-position: -756px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_064{background-position: -792px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_065{background-position: -828px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_066{background-position: -864px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_067{background-position: -900px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_068{background-position: -936px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_069{background-position: -972px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_070{background-position: -1008px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_071{background-position: -1044px -756px;}
+.fr-popup .fr-icon.fr-emoji.e_072{background-position: 0px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_073{background-position: -36px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_074{background-position: -72px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_075{background-position: -108px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_076{background-position: -144px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_077{background-position: -180px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_078{background-position: -216px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_079{background-position: -252px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_080{background-position: -288px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_081{background-position: -324px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_082{background-position: -360px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_083{background-position: -396px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_084{background-position: -432px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_085{background-position: -468px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_086{background-position: -504px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_087{background-position: -540px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_088{background-position: -576px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_089{background-position: -612px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_090{background-position: -648px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_091{background-position: -684px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_092{background-position: -720px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_093{background-position: -756px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_094{background-position: -792px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_095{background-position: -828px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_096{background-position: -864px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_097{background-position: -900px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_098{background-position: -936px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_099{background-position: -972px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_100{background-position: -1008px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_101{background-position: -1044px -792px;}
+.fr-popup .fr-icon.fr-emoji.e_102{background-position: 0px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_103{background-position: -36px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_104{background-position: -72px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_105{background-position: -108px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_106{background-position: -144px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_107{background-position: -180px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_108{background-position: -216px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_109{background-position: -252px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_110{background-position: -288px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_111{background-position: -324px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_112{background-position: -360px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_113{background-position: -396px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_114{background-position: -432px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_115{background-position: -468px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_116{background-position: -504px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_117{background-position: -540px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_118{background-position: -576px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_119{background-position: -612px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_120{background-position: -648px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_121{background-position: -684px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_122{background-position: -720px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_123{background-position: -756px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_124{background-position: -792px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_125{background-position: -828px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_126{background-position: -864px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_127{background-position: -900px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_128{background-position: -936px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_129{background-position: -972px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_130{background-position: -1008px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_131{background-position: -1044px -828px;}
+.fr-popup .fr-icon.fr-emoji.e_132{background-position: 0px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_133{background-position: -36px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_134{background-position: -72px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_135{background-position: -108px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_136{background-position: -144px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_137{background-position: -180px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_138{background-position: -216px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_139{background-position: -252px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_140{background-position: -288px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_141{background-position: -324px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_142{background-position: -360px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_143{background-position: -396px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_144{background-position: -432px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_145{background-position: -468px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_146{background-position: -504px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_147{background-position: -540px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_148{background-position: -576px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_149{background-position: -612px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_150{background-position: -648px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_151{background-position: -684px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_152{background-position: -720px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_153{background-position: -756px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_154{background-position: -792px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_155{background-position: -828px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_156{background-position: -864px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_157{background-position: -900px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_158{background-position: -936px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_159{background-position: -972px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_160{background-position: -1008px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_161{background-position: -1044px -864px;}
+.fr-popup .fr-icon.fr-emoji.e_162{background-position: 0px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_163{background-position: -36px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_164{background-position: -72px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_165{background-position: -108px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_166{background-position: -144px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_167{background-position: -180px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_168{background-position: -216px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_169{background-position: -252px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_170{background-position: -288px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_171{background-position: -324px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_172{background-position: -360px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_173{background-position: -396px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_174{background-position: -432px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_175{background-position: -468px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_176{background-position: -504px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_177{background-position: -540px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_178{background-position: -576px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_179{background-position: -612px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_180{background-position: -648px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_181{background-position: -684px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_182{background-position: -720px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_183{background-position: -756px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_184{background-position: -792px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_185{background-position: -828px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_186{background-position: -864px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_187{background-position: -900px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_188{background-position: -936px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_189{background-position: -972px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_190{background-position: -1008px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_191{background-position: -1044px -900px;}
+.fr-popup .fr-icon.fr-emoji.e_192{background-position: 0px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_193{background-position: -36px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_194{background-position: -72px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_195{background-position: -108px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_196{background-position: -144px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_197{background-position: -180px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_198{background-position: -216px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_199{background-position: -252px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_200{background-position: -288px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_201{background-position: -324px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_202{background-position: -360px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_203{background-position: -396px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_204{background-position: -432px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_205{background-position: -468px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_206{background-position: -504px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_207{background-position: -540px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_208{background-position: -576px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_209{background-position: -612px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_210{background-position: -648px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_211{background-position: -684px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_212{background-position: -720px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_213{background-position: -756px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_214{background-position: -792px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_215{background-position: -828px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_216{background-position: -864px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_217{background-position: -900px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_218{background-position: -936px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_219{background-position: -972px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_220{background-position: -1008px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_221{background-position: -1044px -936px;}
+.fr-popup .fr-icon.fr-emoji.e_222{background-position: 0px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_223{background-position: -36px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_224{background-position: -72px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_225{background-position: -108px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_226{background-position: -144px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_227{background-position: -180px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_228{background-position: -216px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_229{background-position: -252px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_230{background-position: -288px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_231{background-position: -324px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_232{background-position: -360px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_233{background-position: -396px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_234{background-position: -432px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_235{background-position: -468px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_236{background-position: -504px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_237{background-position: -540px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_238{background-position: -576px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_239{background-position: -612px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_240{background-position: -648px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_241{background-position: -684px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_242{background-position: -720px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_243{background-position: -756px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_244{background-position: -792px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_245{background-position: -828px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_246{background-position: -864px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_247{background-position: -900px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_248{background-position: -936px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_249{background-position: -972px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_250{background-position: -1008px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_251{background-position: -1044px -972px;}
+.fr-popup .fr-icon.fr-emoji.e_252{background-position: 0px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_253{background-position: -36px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_254{background-position: -72px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_255{background-position: -108px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_256{background-position: -144px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_257{background-position: -180px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_258{background-position: -216px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_259{background-position: -252px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_260{background-position: -288px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_261{background-position: -324px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_262{background-position: -360px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_263{background-position: -396px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_264{background-position: -432px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_265{background-position: -468px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_266{background-position: -504px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_267{background-position: -540px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_268{background-position: -576px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_269{background-position: -612px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_270{background-position: -648px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_271{background-position: -684px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_272{background-position: -720px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_273{background-position: -756px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_274{background-position: -792px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_275{background-position: -828px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_276{background-position: -864px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_277{background-position: -900px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_278{background-position: -936px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_279{background-position: -972px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_280{background-position: -1008px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_281{background-position: -1044px -1008px;}
+.fr-popup .fr-icon.fr-emoji.e_282{background-position: 0px -1044px;}
+.fr-popup .fr-icon.fr-emoji.e_283{background-position: -36px -1044px;}
+.fr-popup .fr-icon.fr-emoji.e_284{background-position: -72px -1044px;}
+.fr-popup .fr-icon.fr-emoji.e_285{background-position: -108px -1044px;}
+.fr-popup .fr-icon.fr-emoji.e_286{background-position: -144px -1044px;}

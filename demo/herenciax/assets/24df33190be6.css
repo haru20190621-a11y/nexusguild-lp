@@ -1,0 +1,170 @@
+.sd[data-s-66beaa44-1359-46fe-9cc6-6b7285cbc3be] {
+            color: #333;
+            font-family: var(--s-font-a5950c79);
+            font-size: 14px;
+            font-weight: 600;
+            height: auto;
+            line-height: 1.4;
+            text-align: left;
+            width: auto;
+            max-width: 100%;
+            justify-content: flex-start;
+          }
+.sd[data-s-81e32956-a9a5-450e-87e5-1912d5f42945] {
+            color: #333;
+            font-family: var(--s-font-a5950c79);
+            font-size: 14px;
+            font-weight: 600;
+            height: auto;
+            line-height: 1.4;
+            text-align: left;
+            width: auto;
+            max-width: 100%;
+            justify-content: flex-start;
+          }
+.sd[data-s-e178ee48-8c84-417f-8cae-5bb87d6c5e4b] {
+            color: #333;
+            font-family: var(--s-font-a5950c79);
+            font-size: 14px;
+            font-weight: 600;
+            height: auto;
+            line-height: 1.4;
+            text-align: left;
+            width: auto;
+            max-width: 100%;
+            justify-content: flex-start;
+          }
+.sd[data-s-673c2f69-7ad3-48a3-aac0-bca2a442bf85] {
+            color: #333;
+            font-family: var(--s-font-a5950c79);
+            font-size: 14px;
+            font-weight: 600;
+            height: auto;
+            line-height: 1.4;
+            text-align: left;
+            width: auto;
+            max-width: 100%;
+            justify-content: flex-start;
+          }
+
+
+          ._isMargin0 {
+            margin-top: 0px;
+          }
+
+          ._isMargin200{
+            margin-top: 177px;
+          }
+
+          .sd[data-s-db57927a-91a0-499b-81fe-45b97aa94b8e-top] {
+            /* align-content: flex-start;
+            align-items: flex-start;
+            background: rgba(0, 0, 0, 0.0);
+            border-radius: 0px;
+            flex: none;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            gap: 0px;
+            height: calc(100% - (var(--gap-v-6d695e15-a5ee-4702-b094-751851f5190b) * 0));
+            justify-content: flex-start;
+            padding: 0;
+            width: auto;
+            --gap-h-db57927a-91a0-499b-81fe-45b97aa94b8e: 0px;
+            --gap-v-db57927a-91a0-499b-81fe-45b97aa94b8e: 0px;
+            --gap-uuid: db57927a-91a0-499b-81fe-45b97aa94b8e;
+            max-width: 100%; */
+            align-content: center;
+            align-items: center;
+            background: #FFFFFF;
+            border-radius: 0;
+            box-shadow: none;
+            display: none;
+            flex: none;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            height: 80px;
+            justify-content: center;
+            width: 80px;
+            max-width: 100%;
+          }
+
+          @media screen and (max-width: 840px) {
+            .sd[data-s-db57927a-91a0-499b-81fe-45b97aa94b8e-top] {
+              display: flex;
+            }
+          }
+
+          @media screen and (max-width: 540px) {
+            .sd[data-s-db57927a-91a0-499b-81fe-45b97aa94b8e-top] {
+              align-content: flex-start;
+              align-items: flex-start;
+              background: rgba(0, 0, 0, 0.0);
+              border-radius: 0px;
+              flex: none;
+              flex-direction: column;
+              flex-wrap: nowrap;
+              gap: 0px;
+              height: calc(100% - (var(--gap-v-6d695e15-a5ee-4702-b094-751851f5190b) * 0));
+              justify-content: flex-start;
+              padding: 0;
+              width: auto;
+              --gap-h-db57927a-91a0-499b-81fe-45b97aa94b8e: 0px;
+              --gap-v-db57927a-91a0-499b-81fe-45b97aa94b8e: 0px;
+              --gap-uuid: db57927a-91a0-499b-81fe-45b97aa94b8e;
+              max-width: 100%;
+            }
+          }
+
+
+          .icon_mansion {
+            align-content: flex-start;
+            align-items: flex-start;
+            background: rgba(0, 0, 0, 0.0);
+            border-bottom: 0px solid #EEEEEE;
+            border-left: 0px solid #EEEEEE;
+            border-right: 0px solid #EEEEEE;
+            border-top: 0px solid #EEEEEE;
+            flex: 1 ;
+            flex-direction: row ;
+            flex-wrap: nowrap ;
+            height: auto ;
+            justify-content: flex-start;
+            margin: 0px 0px 0px 0px;
+            padding: 04px 0px 0px 0px;
+            width: auto ;
+            /* max-width: calc(100% - 40px); */
+            max-width: 100% ;
+          }
+
+          .icon_mansion img {
+            height: 72px ;
+            justify-content: flex-start ;
+            margin: 0px 10px 10px 0px ;
+            padding: 0px 0px 0px 0px ;
+            width: auto ;
+            display:unset !important;
+          }
+
+          @media screen and (max-width: 840px) {
+            .icon_mansion img {
+              height: 72px ;
+              justify-content: flex-start ;
+              margin: 0px 10px 10px 0px ;
+              padding: 0px 0px 0px 0px ;
+              width: auto ;
+              display:unset !important;
+            }
+          }
+
+          @media screen and (max-width: 540px) {
+
+            .icon_mansion img {
+              height: 69px ;
+              justify-content: flex-start ;
+              margin: 0px 5px 5px 0px ;
+              padding: 0px 0px 0px 0px ;
+              width: auto ;
+              display:unset !important;
+            }
+          }
+
